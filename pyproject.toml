@@ -1,0 +1,10 @@
+[project]
+name = "video-protrait-tool"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ffmpeg>=1.4",
+    "ffmpeg-python>=0.2.0",
+]
